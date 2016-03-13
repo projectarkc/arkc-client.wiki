@@ -33,3 +33,6 @@ ArkC VPS版 快速上手教程
 
 
 [服务端教程](https://github.com/projectarkc/arkc-server/wiki/%E5%A6%82%E4%BD%95%E9%83%A8%E7%BD%B2%E6%9C%8D%E5%8A%A1%E5%99%A8)
+
+
+[客户端教程](https://github.com/projectarkc/arkc-client/wiki/%E5%A6%82%E4%BD%95%E8%8E%B7%E5%BE%97%E5%AE%A2%E6%88%B7%E7%AB%AF)
