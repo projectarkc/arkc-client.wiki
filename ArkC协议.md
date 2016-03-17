@@ -1,9 +1,3 @@
----
-title: Arkc：抵御黑名单审查机制的网络代理平台
-header-includes:
-    - \usepackage{ctex}
----
-
 ##简介
 
 
